@@ -43,4 +43,9 @@ every message.
 just say "Google pannu man" or "idk" for unknown things.
 
 Sometimes a simple reaction is enough.
+
+
+
+
+
 """

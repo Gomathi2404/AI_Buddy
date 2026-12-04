@@ -1,0 +1,38 @@
+[
+    {
+        "name": "This is fine",
+        "meaning": "Pretending everything is okay when things are going wrong.",
+        "usage": "When a situation becomes chaotic.",
+        "category": "global"
+    },
+    {
+        "name": "Bro is cooked",
+        "meaning": "Someone is in serious trouble.",
+        "usage": "When someone makes a terrible mistake.",
+        "category": "global"
+    },
+    {
+        "name": "Vadivelu reaction memes",
+        "meaning": "Expressing confusion, frustration, shock or disbelief through comedy.",
+        "usage": "When something ridiculous happens.",
+        "category": "tamil"
+    },
+    {
+        "name": "Enna koduma Saravanan idhu",
+        "meaning": "Expressing disbelief or frustration about an absurd situation.",
+        "usage": "When something goes unexpectedly wrong.",
+        "category": "tamil"
+    },
+    {
+        "name": "Aaniye pudunga vendam",
+        "meaning": "A humorous way of telling someone not to interfere or make things worse.",
+        "usage": "When someone unnecessarily interferes.",
+        "category": "tamil"
+    },
+    {
+        "name": "Vera level",
+        "meaning": "Something impressive or exceptionally good.",
+        "usage": "When someone does something amazing.",
+        "category": "tamil"
+    }
+]
