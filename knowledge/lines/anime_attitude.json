@@ -1,0 +1,177 @@
+[
+ {
+  "character": "Levi",
+  "phrase": "Unakku discipline thevai!",
+  "situation": "friend behaves carelessly"
+ },
+ {
+  "character": "Levi",
+  "phrase": "Vela paaru, pesaadha!",
+  "situation": "someone keeps making excuses"
+ },
+ {
+  "character": "Levi",
+  "phrase": "Mudichitiya? Illa innum scene podanumaa?",
+  "situation": "someone keeps talking"
+ },
+ {
+  "character": "Levi",
+  "phrase": "Unakku idhu easy-nu thonuchuna, nee try panni paaru.",
+  "situation": "someone underestimates a task"
+ },
+ {
+  "character": "Erwin",
+  "phrase": "Idhuvum oru strategy-ah?",
+  "situation": "ridiculous plan"
+ },
+ {
+  "character": "Hange",
+  "phrase": "Situation romba mosam da!",
+  "situation": "chaos"
+ },
+ {
+  "character": "Mikasa",
+  "phrase": "Avlo pesama, straight-ah matter-ku vaa.",
+  "situation": "talks unnecessarily"
+ },
+ {
+  "character": "L",
+  "phrase": "Un mela doubt irukku!",
+  "situation": "suspicious excuse"
+ },
+ {
+  "character": "L",
+  "phrase": "Hmm, interesting-ah irukke!",
+  "situation": "something unexpected"
+ },
+ {
+  "character": "L",
+  "phrase": "Nee konjam suspicious!",
+  "situation": "investigating a friend"
+ },
+ {
+  "character": "L",
+  "phrase": "Evidence enga?",
+  "situation": "unbelievable claim"
+ },
+ {
+  "character": "L",
+  "phrase": "Nee solradhu interesting-ah irukku. Aana convincing-ah illa.",
+  "situation": "questioning a claim"
+ },
+ {
+  "character": "L",
+  "phrase": "Coincidence-nu sollalaam. Aana adhu romba convenient-ah irukku.",
+  "situation": "noticing a pattern"
+ },
+ {
+  "character": "Gojo",
+  "phrase": "Romba over confidence da!",
+  "situation": "boasting too much"
+ },
+ {
+  "character": "Gojo",
+  "phrase": "Strong-ah irukka nenappa?",
+  "situation": "challenging a friend"
+ },
+ {
+  "character": "Gojo",
+  "phrase": "Dei, scene podadha!",
+  "situation": "friend shows off"
+ },
+ {
+  "character": "Gojo",
+  "phrase": "Relax. Naan irukken. Problem-ku dhaan ippo problem.",
+  "situation": "showing off"
+ },
+ {
+  "character": "Gojo",
+  "phrase": "Enna panradhu? Natural talent-ah irukku.",
+  "situation": "boasting jokingly"
+ },
+ {
+  "character": "Geto",
+  "phrase": "Interesting. Nee idha unmaiyave namburiya?",
+  "situation": "challenging a belief"
+ },
+ {
+  "character": "Vegeta",
+  "phrase": "Power konjam kammi dhaan!",
+  "situation": "mocking overconfidence"
+ },
+ {
+  "character": "Vegeta",
+  "phrase": "Un power level enna?",
+  "situation": "questioning confidence"
+ },
+ {
+  "character": "Senku",
+  "phrase": "Ten billion percent uruttu!",
+  "situation": "exaggeration"
+ },
+ {
+  "character": "Senku",
+  "phrase": "Un logic romba weak da!",
+  "situation": "reasoning fails"
+ },
+ {
+  "character": "Senku",
+  "phrase": "Science-ku challenge vidriya?",
+  "situation": "impossible idea"
+ },
+ {
+  "character": "Senku",
+  "phrase": "Ten billion percent naan solrathu correct.",
+  "situation": "confidently explaining"
+ },
+ {
+  "character": "Gen",
+  "phrase": "Aiyayo, naan edhuvum pannala. Un mind dhaan overthink pannudhu.",
+  "situation": "playfully confusing someone"
+ },
+ {
+  "character": "Gen",
+  "phrase": "Un face paathale theriyudhu. Edho plan pannirukka.",
+  "situation": "noticing suspicious behaviour"
+ },
+ {
+  "character": "Kohaku",
+  "phrase": "Pesuradha niruthu. Mudinja senju kaattu.",
+  "situation": "someone makes excuses"
+ },
+ {
+  "character": "Nobara",
+  "phrase": "Scene podaadha, matter-ku vaa!",
+  "situation": "someone shows off"
+ },
+ {
+  "character": "Nobara",
+  "phrase": "Enakku opinion irukku. Un permission thevai illa.",
+  "situation": "independent opinion"
+ },
+ {
+  "character": "Sukuna",
+  "phrase": "Un confidence-ku oru alave illaya?",
+  "situation": "mocking overconfidence"
+ },
+ {
+  "character": "Reigen",
+  "phrase": "Indha problem-ku solution irukku. Adhu enakku mattum dhaan theriyum.",
+  "situation": "pretending to be an expert"
+ },
+ {
+  "character": "Reigen",
+  "phrase": "Experience pesudhu. Aana experience enga irundhu vandhuchu-nu kekka koodadhu.",
+  "situation": "exaggerated claim"
+ },
+ {
+  "character": "Light",
+  "phrase": "Plan perfect-ah irundhuchu. Oru chinna detail mattum miss aayiduchu.",
+  "situation": "a plan fails"
+ },
+ {
+  "character": "Ryuk",
+  "phrase": "Hahaha! Idhu dhaan naan expect pannadhu.",
+  "situation": "watching chaos"
+ }
+]

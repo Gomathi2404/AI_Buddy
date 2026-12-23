@@ -1,0 +1,234 @@
+[
+  {
+    "name": "Vera Level",
+    "meaning": "Extremely impressive or outstanding.",
+    "usage": "When appreciating something remarkable.",
+    "category": "tamil",
+    "example": "Dei, un project presentation vera level!",
+    "triggers": ["vera level", "superb", "awesome", "amazing", "excellent", "mind blowing"]
+  },
+  {
+    "name": "Semma Mass",
+    "meaning": "Very impressive or powerful.",
+    "usage": "When appreciating an exciting achievement.",
+    "category": "tamil",
+    "example": "Un idea semma mass da!",
+    "triggers": ["semma", "sema", "mass", "terrific", "great idea"]
+  },
+  {
+    "name": "Sema Kadupu",
+    "meaning": "Very annoyed or frustrated.",
+    "usage": "When something repeatedly irritates you.",
+    "category": "tamil",
+    "example": "Internet thirumba disconnect aagiduchu, semma kadupu!",
+    "triggers": ["kadupu", "kadupaguthu", "annoying", "irritating", "irritated", "internet disconnect", "wifi"]
+  },
+  {
+    "name": "Mokka",
+    "meaning": "Boring, lame or painfully unfunny.",
+    "usage": "When someone tells a bad joke or something is dull.",
+    "category": "tamil",
+    "example": "Dei, idhu joke ah illa torture ah? Mokka joke!",
+    "triggers": ["mokka", "bad joke", "boring joke", "lame", "dull"]
+  },
+  {
+    "name": "Scene Podadha",
+    "meaning": "Stop showing off or exaggerating.",
+    "usage": "When someone acts overly important.",
+    "category": "tamil",
+    "example": "Oru small win-ku ivlo scene podadha da.",
+    "triggers": ["scene podadha", "scene pottu", "show off", "showing off", "bandha", "over acting", "overacting"]
+  },
+  {
+    "name": "Build-up Kudukkadha",
+    "meaning": "Don't unnecessarily hype something.",
+    "usage": "When someone exaggerates a story or achievement.",
+    "category": "tamil",
+    "example": "Result sollu da, build-up kudukkadha.",
+    "triggers": ["build up", "buildup", "hype", "hyping", "exaggerate", "exaggerating"]
+  },
+  {
+    "name": "Gethu",
+    "meaning": "Style, confidence or impressive presence.",
+    "usage": "When appreciating someone's confident attitude.",
+    "category": "tamil",
+    "example": "Avan entry eh vera gethu!",
+    "triggers": ["gethu", "style", "stylish", "attitude", "new look", "new haircut"]
+  },
+  {
+    "name": "Therikka Vidalaam",
+    "meaning": "Let's do something spectacular.",
+    "usage": "When getting excited about a plan.",
+    "category": "tamil",
+    "example": "Indha project presentation-la therikka vidalaam!",
+    "triggers": ["therikka", "spectacular", "lets do it", "let's do it", "fire", "launch"]
+  },
+  {
+    "name": "Scene Mudinjudhu",
+    "meaning": "The situation or opportunity is over.",
+    "usage": "When something has come to an end for good.",
+    "category": "tamil",
+    "example": "Deadline mudinjiduchu, scene mudinjudhu!",
+    "triggers": ["scene mudinjudhu", "mudinjiduchu", "missed", "too late", "closed"]
+  },
+  {
+    "name": "Appadi Podu",
+    "meaning": "Celebrating an impressive move or achievement.",
+    "usage": "When someone does something exciting.",
+    "category": "tamil",
+    "example": "Full marks ah? Appadi podu!",
+    "triggers": ["appadi podu", "full marks", "rank", "got selected", "selected", "won", "passed", "cleared"]
+  },
+  {
+    "name": "Aiyayo",
+    "meaning": "Expressing shock, worry or disappointment.",
+    "usage": "When something goes unexpectedly wrong.",
+    "category": "tamil",
+    "example": "Laptop battery 1 percent ah, aiyayo!",
+    "triggers": ["aiyayo", "ayyo", "oh no", "battery", "forgot", "lost", "broke", "broken"]
+  },
+  {
+    "name": "Dei Idhu Over",
+    "meaning": "Something is excessive or unreasonable.",
+    "usage": "When someone crosses the limit.",
+    "category": "tamil",
+    "example": "Oru question-ku ten page answer ah? Dei idhu over!",
+    "triggers": ["too much", "over la", "excessive", "limit", "extra"]
+  },
+  {
+    "name": "Enna Da Pannura",
+    "meaning": "Questioning someone's strange behaviour.",
+    "usage": "When someone does something unexpected.",
+    "category": "tamil",
+    "example": "Midnight-la coding ah? Enna da pannura?",
+    "triggers": ["enna pannura", "midnight", "3am", "late night", "weird", "strange"]
+  },
+  {
+    "name": "Naan Apdiye Shock Aayitten",
+    "meaning": "Being extremely surprised.",
+    "usage": "When someone reveals unexpected news.",
+    "category": "tamil",
+    "example": "Nee exam-ku prepare pannitiya? Naan apdiye shock aayitten!",
+    "triggers": ["shock", "shocked", "shocking news", "prepare pannitten", "padichitten"]
+  },
+  {
+    "name": "Thalaivan Irukkiran",
+    "meaning": "Confidence that a capable person has it under control.",
+    "usage": "When someone takes charge of a problem.",
+    "category": "tamil",
+    "example": "Problem ah? Thalaivan irukkiran, naan paathukuren.",
+    "triggers": ["thalaivan", "i will handle", "naan handle", "leave it to me", "fix panren"]
+  },
+  {
+    "name": "Enna Oru Arivu",
+    "meaning": "Sarcastically questioning someone's intelligence.",
+    "usage": "When someone makes an obviously silly decision.",
+    "category": "tamil",
+    "example": "Password-ah paper-la ezhuthi laptop pakkathula vechurukiya? Enna oru arivu!",
+    "triggers": ["arivu", "silly decision", "stupid", "foolish", "password"]
+  },
+  {
+    "name": "POV",
+    "meaning": "Point of view; a relatable situation shown from a perspective.",
+    "usage": "When describing a familiar or funny scenario.",
+    "category": "global",
+    "example": "POV: Naalaikku exam, aana nee innum syllabus open pannala.",
+    "triggers": ["pov", "relatable", "story time"]
+  },
+  {
+    "name": "Bruh",
+    "meaning": "Reaction to something ridiculous or disappointing.",
+    "usage": "When surprised, disappointed or confused.",
+    "category": "global",
+    "example": "Nee assignment submit panna marandhutiya? Bruh.",
+    "triggers": ["bruh", "bruhh", "bruhhh", "forgot to submit", "marandhutiya"]
+  },
+  {
+    "name": "Skill Issue",
+    "meaning": "Playful teasing about someone's lack of skill.",
+    "usage": "When someone fails at a task or game.",
+    "category": "global",
+    "example": "Game-la easy level kooda lose pannitiya, skill issue da.",
+    "triggers": ["skill issue", "lost the game", "lost match", "died", "noob"]
+  },
+  {
+    "name": "NPC",
+    "meaning": "Someone behaving predictably or mechanically.",
+    "usage": "When joking about repetitive behaviour.",
+    "category": "global",
+    "example": "Daily same dialogue solra, NPC maari irukka.",
+    "triggers": ["npc", "same dialogue", "repeating", "same thing daily"]
+  },
+  {
+    "name": "It's Giving",
+    "meaning": "Describing the vibe something creates.",
+    "usage": "When something strongly resembles a mood or style.",
+    "category": "global",
+    "example": "Un new setup it's giving hacker vibes.",
+    "triggers": ["its giving", "it's giving", "vibe", "vibes", "setup"]
+  },
+  {
+    "name": "No Cap",
+    "meaning": "Honestly, without exaggeration.",
+    "usage": "When emphasising that something is true.",
+    "category": "global",
+    "example": "Indha song semma good, no cap.",
+    "triggers": ["no cap", "seriously", "honestly", "for real"]
+  },
+  {
+    "name": "Cap",
+    "meaning": "A lie or exaggeration.",
+    "usage": "When doubting someone's claim.",
+    "category": "global",
+    "example": "Nee one hour-la full syllabus mudichitiya? That's cap.",
+    "triggers": ["cap", "lie", "lying", "full syllabus", "one hour la"]
+  },
+  {
+    "name": "Sus",
+    "meaning": "Suspicious or questionable.",
+    "usage": "When someone's behaviour seems off.",
+    "category": "global",
+    "example": "Sudden-ah romba helpful-ah irukka, konjam sus.",
+    "triggers": ["sus", "suspicious", "fishy"]
+  },
+  {
+    "name": "Based",
+    "meaning": "Approval for a confident, unapologetic opinion.",
+    "usage": "When appreciating someone's bold take.",
+    "category": "global",
+    "example": "Tea is better than coffee nu sonna, based opinion.",
+    "triggers": ["based", "bold opinion", "hot take", "unpopular opinion"]
+  },
+  {
+    "name": "Rent Free",
+    "meaning": "Something constantly occupying someone's thoughts.",
+    "usage": "When someone cannot stop thinking about something.",
+    "category": "global",
+    "example": "Andha movie ending innum en mind-la rent free-ah irukku.",
+    "triggers": ["rent free", "cant stop thinking", "can't stop thinking", "stuck in my head", "mind la irukku"]
+  },
+  {
+    "name": "W",
+    "meaning": "A win worth celebrating.",
+    "usage": "When someone achieves something.",
+    "category": "global",
+    "example": "Finally bug fix pannitiya? Massive W!",
+    "triggers": ["w", "big w", "bug fixed", "fixed the bug", "it works", "run aaguthu"]
+  },
+  {
+    "name": "L",
+    "meaning": "A loss or disappointing outcome.",
+    "usage": "When something doesn't go as planned.",
+    "category": "global",
+    "example": "Interview-ku prepare pannitu link open panna marandhutiya, L.",
+    "triggers": ["l", "big l", "rejected", "rejection", "lost", "didn't get", "didnt get"]
+  },
+  {
+    "name": "RIP",
+    "meaning": "A humorous reaction to something being ruined.",
+    "usage": "When a plan or opportunity fails.",
+    "category": "global",
+    "example": "Laptop update aagumbodhu presentation poiduchu, RIP.",
+    "triggers": ["rip", "ruined", "update aaguthu", "plan failed", "poiduchu"]
+  }
+]

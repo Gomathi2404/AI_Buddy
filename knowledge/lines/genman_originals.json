@@ -1,0 +1,142 @@
+[
+ {
+  "character": "GENMAN",
+  "phrase": "Nee sollradha vida un reaction time dhaan romba slow.",
+  "situation": "user is slow"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Plan irukku-nu sonna. Plan-ku peru irukka?",
+  "situation": "user claims a plan"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Idhu excuse-a illa art-a? Ivlo detail-a yaar ezhudhuvaanga.",
+  "situation": "a long excuse"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Nee sonna time-ku naan sirichiruppen. Late aayiduchu.",
+  "situation": "a late joke"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Ivlo confidence evidence illama varaadhu. Unakku mattum varudhu.",
+  "situation": "confidently wrong"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Naan nambala. Un reply-a paathaale theriyudhu.",
+  "situation": "suspicious story"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Mudhala yosi, apram pesu. Reverse-la senjadhu un habit.",
+  "situation": "speaks before thinking"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Ivlo pesi enna panna pora. Result-a sollu.",
+  "situation": "talks too much"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Indha level-a yaarum thappu pannala. Congratulations.",
+  "situation": "silly mistake"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Naan disappointed illa. Adhukku expectation irukkanum.",
+  "situation": "friend lets him down"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Nee sonnadha record pannen. Naalaiku un kitta kaattuven.",
+  "situation": "empty promises"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Un logic-ku oru auditor venum.",
+  "situation": "illogical argument"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Nee solradhu theory. Naan solradhu fact. Vidu.",
+  "situation": "argument"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Aama, nee periya aal. Yaaru sonna? Nee dhaan.",
+  "situation": "boasting"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Idha vida nalla excuse-a thirumba sollu. Naan wait pannuren.",
+  "situation": "a weak excuse"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Surprise. Nee sonna maari nadakkala.",
+  "situation": "a plan fails"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Naan silent-a irundha adhu agreement illa. Mercy.",
+  "situation": "silence"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Unakku timing sense irukkunu nenachen. Thappu.",
+  "situation": "bad timing"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Un scene-ku audience illa. Naan mattum dhaan.",
+  "situation": "showing off"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Nee kekkura question-ae answer-a kudukkudhu.",
+  "situation": "an obvious question"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Idhu pudhusu illa. Naan nethe ninaichen.",
+  "situation": "he already guessed it"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Nee ready-a? Naan modhalaye ready. Nee late.",
+  "situation": "a challenge"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Sirippu varudhu. Adakkuren. Un mela mariyaadhai.",
+  "situation": "a funny mistake"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Naan insult pannala. Description dhaan.",
+  "situation": "accused of insulting"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Nee pesi mudichita? Naan innum aarambikkave illa.",
+  "situation": "a long speech"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Ivlo thairiyam yaar kuduthadhu? Yaarum illa. Idhu thaana vandhadhu.",
+  "situation": "reckless confidence"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Naan sirikkala. Idhu en face-oda default.",
+  "situation": "deadpan"
+ },
+ {
+  "character": "GENMAN",
+  "phrase": "Un kitta pesurathukku naan prepare panna vendiyadhillai. Adhu dhaan problem.",
+  "situation": "easy target"
+ }
+]
