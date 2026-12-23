@@ -1,49 +1,88 @@
-
 import json
 import re
 from pathlib import Path
 
-MEME_FILE = Path(__file__).parent / "knowledge" / "memes.json"
+KNOWLEDGE_DIR = Path(__file__).parent / "knowledge"
+KNOWLEDGE_FILES = ["memes.json", "slang.json", "trends.json"]
 
-STOP_WORDS = {
-    "is", "a", "an", "the", "am", "are",
-    "was", "were", "in", "on", "of", "to",
-    "and", "or", "i", "you", "me", "my"
-}
+# A match needs at least this score, so one random word does not pull in a meme.
+MIN_SCORE = 3
 
-
-def load_memes():
-    with open(MEME_FILE, "r", encoding="utf-8") as file:
-        return json.load(file)
+NAME_MATCH_SCORE = 6
+PHRASE_TRIGGER_SCORE = 4
+WORD_TRIGGER_SCORE = 3
 
 
-def get_words(text):
-    return set(re.findall(r"\w+", text.lower()))
+def normalize(text):
+    """Lowercase and split into plain word tokens."""
+    return re.findall(r"\w+", text.lower())
 
 
-def search_memes(user_message):
-    memes = load_memes()
+def load_entries():
+    """Read every knowledge file once. Empty or broken files are skipped."""
+    entries = []
 
-    query_words = get_words(user_message) - STOP_WORDS
+    for file_name in KNOWLEDGE_FILES:
+        path = KNOWLEDGE_DIR / file_name
+
+        if not path.exists() or path.stat().st_size == 0:
+            continue
+
+        try:
+            with open(path, "r", encoding="utf-8") as file:
+                data = json.load(file)
+        except (json.JSONDecodeError, OSError):
+            print(f"[meme_search] could not read {file_name}, skipping it")
+            continue
+
+        for item in data:
+            item["_name_phrase"] = " ".join(normalize(item["name"]))
+            item["_triggers"] = [
+                " ".join(normalize(trigger))
+                for trigger in item.get("triggers", [])
+                if normalize(trigger)
+            ]
+            entries.append(item)
+
+    return entries
+
+
+ENTRIES = load_entries()
+
+
+def reload_knowledge():
+    """Call this after editing the json files while the app is running."""
+    global ENTRIES
+    ENTRIES = load_entries()
+
+
+def search_memes(user_message, limit=2):
+    tokens = normalize(user_message)
+
+    if not tokens:
+        return []
+
+    token_set = set(tokens)
+    padded_text = " " + " ".join(tokens) + " "
+
     results = []
 
-    if not query_words:
-        return results
+    for item in ENTRIES:
+        score = 0
 
-    for meme in memes:
-        name_words = get_words(meme["name"])
-        context_words = get_words(
-            meme["meaning"] + " " + meme["usage"]
-        )
+        if item["_name_phrase"] and f" {item['_name_phrase']} " in padded_text:
+            score += NAME_MATCH_SCORE
 
-        score = (
-            len(query_words & name_words) * 3
-            + len(query_words & context_words)
-        )
+        for trigger in item["_triggers"]:
+            if " " in trigger:
+                if f" {trigger} " in padded_text:
+                    score += PHRASE_TRIGGER_SCORE
+            elif trigger in token_set:
+                score += WORD_TRIGGER_SCORE
 
-        if score > 0:
-            results.append((score, meme))
+        if score >= MIN_SCORE:
+            results.append((score, item))
 
-    results.sort(key=lambda item: item[0], reverse=True)
+    results.sort(key=lambda pair: pair[0], reverse=True)
 
-    return [meme for score, meme in results]
+    return [item for score, item in results[:limit]]

@@ -1,38 +1,130 @@
 [
-    {
-        "name": "This is fine",
-        "meaning": "Pretending everything is okay when things are going wrong.",
-        "usage": "When a situation becomes chaotic.",
-        "category": "global"
-    },
-    {
-        "name": "Bro is cooked",
-        "meaning": "Someone is in serious trouble.",
-        "usage": "When someone makes a terrible mistake.",
-        "category": "global"
-    },
-    {
-        "name": "Vadivelu reaction memes",
-        "meaning": "Expressing confusion, frustration, shock or disbelief through comedy.",
-        "usage": "When something ridiculous happens.",
-        "category": "tamil"
-    },
-    {
-        "name": "Enna koduma Saravanan idhu",
-        "meaning": "Expressing disbelief or frustration about an absurd situation.",
-        "usage": "When something goes unexpectedly wrong.",
-        "category": "tamil"
-    },
-    {
-        "name": "Aaniye pudunga vendam",
-        "meaning": "A humorous way of telling someone not to interfere or make things worse.",
-        "usage": "When someone unnecessarily interferes.",
-        "category": "tamil"
-    },
-    {
-        "name": "Vera level",
-        "meaning": "Something impressive or exceptionally good.",
-        "usage": "When someone does something amazing.",
-        "category": "tamil"
-    }
+  {
+    "name": "Enna Koduma Saravanan Idhu",
+    "meaning": "Reacting to something absurd, unfair or ridiculous.",
+    "usage": "When something unexpectedly goes wrong.",
+    "category": "tamil",
+    "example": "Dei, 2 hours work panniyum file save aagala, enna koduma Saravanan idhu!",
+    "triggers": ["koduma", "saravanan", "unfair", "ridiculous", "absurd", "file save", "crash", "crashed", "hang", "hanged", "error", "aagala", "poiduchu"]
+  },
+  {
+    "name": "Aaniye Pudunga Vendam",
+    "meaning": "Don't interfere or make things worse.",
+    "usage": "When someone is unnecessarily interfering.",
+    "category": "tamil",
+    "example": "Naan paathukuren da, aaniye pudunga vendam.",
+    "triggers": ["interfere", "interfering", "disturb", "disturbing", "naan paathukuren", "kedukkadha", "spoil", "spoiling", "touch pannadha"]
+  },
+  {
+    "name": "Idhu Namma List Leye Illaye",
+    "meaning": "Something completely unexpected that was never on the radar.",
+    "usage": "When something surprising happens.",
+    "category": "tamil",
+    "example": "Avan coding competition win pannitaan ah? Idhu namma list leye illaye!",
+    "triggers": ["unexpected", "never expected", "surprise", "surprising", "topper", "shocking", "nambave mudiyala"]
+  },
+  {
+    "name": "Venaam Valikkudhu Azhudhuruven",
+    "meaning": "A playful, exaggerated complaint.",
+    "usage": "When someone keeps teasing or troubling you.",
+    "category": "tamil",
+    "example": "Podhum da kalaaichadhu, venaam valikkudhu azhudhuruven.",
+    "triggers": ["tease", "teasing", "kalaai", "kalaaikkira", "troll", "trolling", "stop it", "podhum da", "roast"]
+  },
+  {
+    "name": "Idhellam Oru Pozhappa",
+    "meaning": "Mocking a situation or effort that feels pointless.",
+    "usage": "When something seems like a waste of time.",
+    "category": "tamil",
+    "example": "Three hours wait panni one biscuit dhaan kedachudha, idhellam oru pozhappa!",
+    "triggers": ["waste", "wasted", "pointless", "useless", "queue", "waiting", "time waste", "pozhappu", "pozhappa"]
+  },
+  {
+    "name": "Adhu Vera Vaai, Idhu Naara Vaai",
+    "meaning": "Calling out someone for contradicting themselves.",
+    "usage": "When someone changes their story or breaks their word.",
+    "category": "tamil",
+    "example": "Morning one maari sonna, evening vera maari solra, adhu vera vaai idhu naara vaai!",
+    "triggers": ["contradict", "contradicting", "changed story", "maathi sonna", "promise", "promised", "said earlier", "double standard", "lied"]
+  },
+  {
+    "name": "Kazhudhaikku Theriyuma Karpoora Vaasam",
+    "meaning": "A Tamil proverb: someone fails to appreciate the value of something good.",
+    "usage": "When a person does not understand the worth of something.",
+    "category": "tamil",
+    "example": "Avanukku indha music oda greatness puriyala, kazhudhaikku theriyuma karpoora vaasam!",
+    "triggers": ["appreciate", "doesn't understand", "doesnt understand", "puriyala", "worth", "value", "undervalue"]
+  },
+  {
+    "name": "Summa Kizhi",
+    "meaning": "Go do it brilliantly and with energy.",
+    "usage": "Encouraging someone before an exciting task.",
+    "category": "tamil",
+    "example": "Stage-ku po da, summa kizhi!",
+    "triggers": ["all the best", "stage", "presentation", "interview", "perform", "demo", "viva", "wish me luck"]
+  },
+  {
+    "name": "This Is Fine",
+    "meaning": "Pretending everything is okay while things fall apart.",
+    "usage": "When a situation becomes chaotic and the person stays calm anyway.",
+    "category": "global",
+    "example": "Deadline nalaiku, code-la 40 errors, naan: this is fine.",
+    "triggers": ["chaos", "chaotic", "everything wrong", "pretend", "panic", "burning", "40 errors", "all errors"]
+  },
+  {
+    "name": "Bro Is Cooked",
+    "meaning": "Someone is in serious trouble.",
+    "usage": "When someone is clearly in a hopeless situation.",
+    "category": "global",
+    "example": "Assignment deadline innikku, avan start kooda pannala; bro is cooked.",
+    "triggers": ["cooked", "deadline", "exam", "backlog", "arrear", "fail", "failed", "padikkala", "start pannala", "marandhuten"]
+  },
+  {
+    "name": "Let Him Cook",
+    "meaning": "Let someone continue, they might have a good idea.",
+    "usage": "When someone is working on an interesting or weird idea.",
+    "category": "global",
+    "example": "Avan idea konjam weird-ah irukku, but let him cook.",
+    "triggers": ["let him cook", "my idea", "new idea", "experiment", "trying something", "build panren", "plan panren"]
+  },
+  {
+    "name": "Plot Twist",
+    "meaning": "An unexpected change in events.",
+    "usage": "When something surprising happens.",
+    "category": "global",
+    "example": "Padikkala nu sonna, highest mark eduthirukka; plot twist!",
+    "triggers": ["plot twist", "twist", "turns out", "suddenly", "out of nowhere"]
+  },
+  {
+    "name": "Doge",
+    "meaning": "A Shiba Inu meme with playful broken-English captions.",
+    "usage": "When joking with exaggerated excitement.",
+    "category": "global",
+    "example": "Much coding, very bugs, wow.",
+    "triggers": ["doge", "shiba", "much wow", "very wow"]
+  },
+  {
+    "name": "Distracted Boyfriend",
+    "meaning": "A meme about being tempted away from what you should be doing.",
+    "usage": "When someone abandons one task for something more tempting.",
+    "category": "global",
+    "example": "Assignment pakkathula irukku, aana YouTube dhaan en distracted boyfriend moment.",
+    "triggers": ["distracted", "distraction", "youtube", "reels", "instagram", "procrastinate", "procrastinating", "temptation"]
+  },
+  {
+    "name": "Touch Grass",
+    "meaning": "Take a break from being online.",
+    "usage": "When someone spends too long on screens or games.",
+    "category": "global",
+    "example": "Six hours continuous gaming ah? Dei, touch grass.",
+    "triggers": ["touch grass", "gaming", "gamed", "hours gaming", "screen time", "all day phone", "outside"]
+  },
+  {
+    "name": "Main Character Energy",
+    "meaning": "Acting confident and central to the moment.",
+    "usage": "When someone confidently takes the spotlight.",
+    "category": "global",
+    "example": "Full confidence-la stage-ku pona, main character energy!",
+    "triggers": ["main character", "confident", "confidence", "entry", "spotlight", "swag"]
+  }
 ]

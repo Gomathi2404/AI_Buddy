@@ -1,7 +1,7 @@
 
 from memory import remember, get_memories
 
-remember("I love anime and coding.")
+remember("")
 
 print("AI_Buddy's memories:")
 print(get_memories())

@@ -1,12 +1,21 @@
 from meme_search import search_memes
 
-message = input("You: ")
+print("Meme search test. Type 'exit' to stop.\n")
 
-results = search_memes(message)
+while True:
+    message = input("You: ")
 
-print("\nFound memes:")
+    if message.lower() == "exit":
+        break
 
-for meme in results:
-    print(meme["name"])
-    print(meme["meaning"])
-    print("----------------")
+    results = search_memes(message)
+
+    if not results:
+        print("  no meme matched\n")
+        continue
+
+    for meme in results:
+        print(f"  match: {meme['name']} ({meme['category']})")
+        print(f"  meaning: {meme['meaning']}")
+
+    print()

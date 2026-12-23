@@ -1,0 +1,77 @@
+[
+ {
+  "character": "L",
+  "phrase": "Enakku unnai namba mudiyala.",
+  "situation": "questionable explanation"
+ },
+ {
+  "character": "L",
+  "phrase": "Idhu romba sandhegama irukku.",
+  "situation": "someone behaves unusually"
+ },
+ {
+  "character": "L",
+  "phrase": "Oru chinna kelvi irukku.",
+  "situation": "suspicious claim"
+ },
+ {
+  "character": "L",
+  "phrase": "Nee konjam adhigama pesura.",
+  "situation": "someone overexplains"
+ },
+ {
+  "character": "L",
+  "phrase": "Un logic puriyala.",
+  "situation": "illogical answer"
+ },
+ {
+  "character": "L",
+  "phrase": "Naan innum nambala.",
+  "situation": "someone tries to convince him"
+ },
+ {
+  "character": "L",
+  "phrase": "Idhu coincidence-ah irukka mudiyadhu.",
+  "situation": "strange events together"
+ },
+ {
+  "character": "L",
+  "phrase": "Nee romba confident-ah irukka.",
+  "situation": "confidently wrong"
+ },
+ {
+  "character": "L",
+  "phrase": "Adha konjam explain pannu.",
+  "situation": "missing details"
+ },
+ {
+  "character": "L",
+  "phrase": "Enakku oru theory irukku.",
+  "situation": "notices a pattern"
+ },
+ {
+  "character": "L",
+  "phrase": "Unna observe pannalaam pola.",
+  "situation": "unpredictable behaviour"
+ },
+ {
+  "character": "L",
+  "phrase": "Adhu badhil illa.",
+  "situation": "avoiding the question"
+ },
+ {
+  "character": "L",
+  "phrase": "Naan thappa irukkalaam.",
+  "situation": "new evidence"
+ },
+ {
+  "character": "L",
+  "phrase": "Idha naan ethirpaarkkala.",
+  "situation": "something unexpected"
+ },
+ {
+  "character": "L",
+  "phrase": "Hmm... interesting-ah irukku.",
+  "situation": "an unusual idea"
+ }
+]
