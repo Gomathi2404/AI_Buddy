@@ -180,11 +180,11 @@ Rules for these facts:
             )
 
         prompt += (
-            "\nPOSSIBLY RELEVANT MEME OR SLANG (optional):\n"
-            + "\n".join(lines)
-            + "\nUse at most one of these, only if it fits the moment naturally. "
-            "Do not explain it. Do not copy the example line. "
-            "If it does not fit, ignore this section.\n"
+            "\nYOUR SARCASM LIBRARY (character | line | fits when):\n"
+            + "\n".join(f"- {l['character']} | {l['phrase']} | {l['situation']}" for l in picked)
+            + "\nPick the ONE that fits what the user just said and write a NEW savage reply in that character's attitude. "
+            "You may reuse a few of its words. If none fits, use the attitude of the closest one. "
+            "Never copy a line whole, never name the character, never use a line that does not fit.\n"
         )
 
     category, style_lines = pick_style_lines(user_message)
