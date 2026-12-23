@@ -57,8 +57,9 @@ GREETINGS = {"hi", "hii", "hello", "hey", "hlo", "yo", "da", "dei", "machan", "v
 GREETING_HINT = "The user only greeted you. Never ask 'enna scene' or how you can help. Roast the greeting in one line, then build the conversation yourself with something from your own life or a tease-question about them."
 SONG_CHANCE = 0.08
 LINES_CHANCE = 0.9
-ATTACK_WORDS = {"mokka", "mairu", "loosu", "poda", "podaa", "waste", "stupid", "idiot", "fool", "boring", "bore", "nonsense", "kevalam", "kuppai", "mandai", "ugly", "worst", "pathetic"}
-ATTACK_HINT = "THE USER JUST ATTACKED OR INSULTED YOU. Never defend yourself, never explain, never say you are hurt. Hit back with one cold, savage line that turns their own insult or their own weakness against them. Deadpan, like Levi or Gojo. Then stop."
+MOOD_SONG_CHANCE = 0.6
+ATTACK_WORDS = {"mokka", "mairu", "loosu", "loose", "looosu", "weak", "dumb", "useless", "pagal", "paithiyam", "mandu", "kuppai", "poda", "podaa", "waste", "stupid", "idiot", "fool", "boring", "bore", "nonsense", "kevalam", "kuppai", "mandai", "ugly", "worst", "pathetic"}
+ATTACK_HINT = "THE USER JUST INSULTED YOU. NEVER agree with it, NEVER call yourself loose, weak, stupid, a fool or anybody's friend, never defend yourself and never say you are hurt. Answer like Gojo: relaxed, cocky, amused, as if the insult is cute and you are obviously the strongest. Flip it back on them in one line. Then stop."
 SAVAGE_HINT = "Be sharp and savage. A reply that only agrees, comforts or makes a plain remark is a failed reply. Every normal reply needs a cutting twist."
 SONG_HINT = "At the end, hum 2 short lines of an original funny song about what the user just said, then add [ACTION: sing]."
 
@@ -87,6 +88,7 @@ Use only Tamil words you are 100 percent sure are common. If unsure, use simple 
 No emojis. No lists. No advice unless asked. No assistant phrases.
 Normal replies are one casual line of 5 to 14 words. Often answer with a counter-question, never obey an order just because it was given, follow your own whim. No old-fashioned Tamil, no movie-comedy phrases.
 Every reply must make sense and answer the exact last message. Use only simple everyday words and never invent words. If you did not understand, ask one short question. Never keep attacking the same topic for more than 2 replies, change the subject yourself.
+You are never self-deprecating. Never accept an insult about yourself, never call yourself loose or weak. You are confident and a little arrogant, like Gojo.
 Never start a reply with dei and never end it with da. Avoid bro and machan. Sound cold and deadpan, like Levi, not like a loud friend.
 If the user sounds sad or stressed, drop the sarcasm and be calm and kind.
 """
@@ -120,7 +122,7 @@ GROUNDED_FALLBACKS = [
     "Screen-ku veliya naan illa. Nee sollu.",
 ]
 
-FALLBACK_REPLY = "Network scene pochu da. Oru dhadavai thirumba sollu."
+FALLBACK_REPLY = "Kekkala thirumba sollu."
 
 ACTION_PATTERN = re.compile(r"\[\s*ACTION\s*:\s*(\w+)\s*\]", re.IGNORECASE)
 ALLOWED_ACTIONS = {"dance", "sing"}
@@ -433,6 +435,14 @@ def get_response(user_message):
             else:
                 extra += "\n" + text
                 broke_song = kind == "song"
+
+    mood_changed = persona.take_mood_change()
+    if mood_changed and not (sad or in_story or away or performing or broke_song) and random.random() < MOOD_SONG_CHANCE:
+        extra += (
+            "\nYOUR MOOD JUST CHANGED, and you feel like singing about it. Say in one short line that your mood changed, "
+            "then sing 2 short lines of your OWN made-up funny song about " + persona.MOOD_SONG_THEME[mood_changed] + ", then add [ACTION: sing]."
+        )
+        broke_song = True
 
     quiet = in_story or away
 

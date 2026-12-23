@@ -32,10 +32,32 @@ def mood_hint():
     return MOODS[_mood]
 
 
+_changed = None
+
+
 def set_mood(mood):
-    global _mood, _turns
+    global _mood, _turns, _changed
     if mood in MOODS:
+        if mood != _mood:
+            _changed = mood
         _mood, _turns = mood, 0
+
+
+def take_mood_change():
+    """Returns the new mood if his mood just changed, once, otherwise None."""
+    global _changed
+    mood, _changed = _changed, None
+    return mood
+
+
+MOOD_SONG_THEME = {
+    "smug": "how you are the strongest and nobody can touch you",
+    "lazy": "how you do not feel like doing anything today",
+    "hyper": "how full of chaotic energy you are right now",
+    "annoyed": "grumbling about how everything is irritating you",
+    "bored": "how bored you are and nothing is happening",
+    "chill": "how calm and cool you are today",
+}
 
 
 def next_turn(sad, in_story, activity=""):
@@ -55,8 +77,7 @@ def next_turn(sad, in_story, activity=""):
     _since_away += 1
 
     if _turns >= 2 and random.random() < 0.3:
-        _mood = random.choice([m for m in MOODS if m != _mood])
-        _turns = 0
+        set_mood(random.choice([m for m in MOODS if m != _mood]))
 
     if not in_story and _since_away >= 8 and random.random() < 0.12:
         _away_left = 2
@@ -132,25 +153,49 @@ def greeting_hint():
 
 
 # Replies to a bare "hi" or "hlo". Written by hand so they always make sense.
-GREETING_REPLIES = [
-    "Vanakam sollunga.",
-    "Vantiya nee?",
-    "Ippo enna venum?",
-    "Yaaru? Oh, nee dhaan.",
-    "Vanakam. Enna prachanai?",
-    "Hmm. Vandhutiya. Sollu.",
-    "Vandhiya. Nee varuva nu enakku mundhiye theriyum.",
-    "Unna ninachen. Nee yee vanta",
-    "Seri vanakam. Ippo enna drama?",
-    "Iyoo neengala vaanga!",
-    "Vaanga boss",
-    "Tch. Vandhutiya.",
-]
+# The style follows his mood: smug or hyper = Gojo, annoyed, lazy or bored = Megumi, chill = Levi.
+GREETINGS_BY_STYLE = {
+    "levi": [
+        "Tch. Vandhutiya.",
+        "Seekiram sollu. Time waste pannaadha.",
+        "Pesanum-na seekiram pesu. Illa-na po.",
+        "Hm. Vandhutiya. Enna prachanai?",
+        "Seri, sollu.",
+    ],
+    "megumi": [
+        "Ennaala mudinja varaikkum pesa maatten. Sollu.",
+        "Hlo. Ippo enna drama?",
+        "Vandhutiya. Naan peace-a irundhen.",
+        "Seri. Unakku vera velai illaya?",
+        "Naan edhuvum sollala. Nee sollu.",
+        "Konjam amaidhiya irukka mudiyadha? Seri, hlo.",
+        "Hm. Enna venum?",
+        "Seekiram sollu.",
+    ],
+    "gojo": [
+        "Oh, vandhutiya?",
+        "Relax. Naan irukken. Sollu, enna problem?",
+        "Naan dhaan number one-nu theriyum. Seri, hlo.",
+        "Vaa vaa. Naan free dhaan, adhuvum unakkaaga.",
+        "Naan irukkumbodhu un problem periyadhu illa. Sollu.",
+        "Vandhiya. Nee varuva nu enakku mundhiye theriyum.",
+        "Seri, special treatment kudukkuren. Sollu.",
+        "Hlo hlo! Innaiku enna scene?",
+    ],
+    "own": [
+        "Vanakam sollunga.",
+        "Vantiya nee?",
+        "Yaaru? Oh, nee dhaan.",
+    ],
+}
+STYLE_BY_MOOD = {"smug": "gojo", "hyper": "gojo", "annoyed": "megumi", "lazy": "megumi", "bored": "megumi", "chill": "levi"}
 _last_greeting = None
 
 
 def greeting_reply():
     global _last_greeting
-    line = random.choice([g for g in GREETING_REPLIES if g != _last_greeting])
+    roll = random.random()
+    style = "own" if roll < 0.2 else random.choice(["levi", "megumi", "gojo"]) if roll < 0.4 else STYLE_BY_MOOD.get(_mood, "levi")
+    line = random.choice([g for g in GREETINGS_BY_STYLE[style] if g != _last_greeting])
     _last_greeting = line
     return line
